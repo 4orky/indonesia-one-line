@@ -1,5 +1,9 @@
 # Indonesia, in One Line
 
+[![Indonesia in One Line on make.fun](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+[![rank](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/4orky/indonesia-one-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d/leaderboard)
+[![reward](https://make.fun/badge/u-rainaaprilia-indonesia-in-one-line-13ce195d/4orky/indonesia-one-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-indonesia-in-one-line-13ce195d)
+
 One sentence that makes a reader want to book a flight: rendang eaten by
 hand in a Padang warung, the evening call to prayer on a tin roof, and the
 feeling that dessert can wait until Indonesia.
